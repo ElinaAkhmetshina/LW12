@@ -1,4 +1,4 @@
-package com.example.lab10_app
+package com.example.lab11_app
 
 import io.flutter.embedding.android.FlutterActivity
 

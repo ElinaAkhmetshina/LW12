@@ -1,6 +1,6 @@
 {
-    "name": "lab11_app",
-    "short_name": "lab11_app",
+    "name": "lab12_app",
+    "short_name": "lab12_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
